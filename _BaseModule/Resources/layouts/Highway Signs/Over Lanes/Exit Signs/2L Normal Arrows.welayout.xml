@@ -67,6 +67,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Destination 2">
@@ -96,6 +97,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Destination 3">
@@ -125,6 +127,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="HwyNumberPlate">
@@ -182,7 +185,9 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
   </children>
   <children>
@@ -213,6 +218,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Arrow Right">
@@ -242,6 +248,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Backside">
@@ -268,5 +275,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
+  <updateGroup>0x00000000</updateGroup>
 </WELayout>

@@ -88,6 +88,7 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
       <children>
         <self itemName="1. Times">
@@ -117,6 +118,7 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
     </children>
     <children>
@@ -164,6 +166,7 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
       <children>
         <self itemName="2. Times">
@@ -193,6 +196,7 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
     </children>
     <children>
@@ -223,6 +227,7 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Backside">
@@ -249,7 +254,9 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Bottom Sign">
@@ -320,6 +327,7 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
       <children>
         <self itemName="2. Symbol">
@@ -349,6 +357,7 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
       <children>
         <self itemName="3. Symbol">
@@ -378,6 +387,7 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
     </children>
     <children>
@@ -405,6 +415,8 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
 </WELayout>

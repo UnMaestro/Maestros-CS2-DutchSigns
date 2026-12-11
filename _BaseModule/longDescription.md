@@ -40,7 +40,7 @@ This is a **Write Everywhere module** that brings a collection of **Dutch signs*
 
 ##  Requirements
 - [Write Everywhere](https://mods.paradoxplaza.com/mods/92908/Windows) – required  
-- [Highway Sign Structures](https://mods.paradoxplaza.com/mods/113261/Windows) – optional but strongly recommended  
+- [Highway Sign Structures](https://mods.paradoxplaza.com/mods/127499/any) – optional but strongly recommended  
 
 
 ###  Fonts
@@ -63,9 +63,9 @@ For copyright reasons, fonts are **not included** in this mod and must be downlo
 
 ---
 
-###  Check out the corrosponding Vanilla Sign Overrider or other Packs
-[Dutch Vanilla Overrider](https://mods.paradoxplaza.com/mods/125249/Windows)
-[Other Packs](https://mods.paradoxplaza.com/authors/UnMaestro)
+###  Check out the corrosponding Vanilla Sign Overrider or Maestro's mods
+- [Dutch Vanilla Overrider](https://mods.paradoxplaza.com/mods/125249/Windows)
+- [Other Packs](https://mods.paradoxplaza.com/authors/UnMaestro)
 
 ---
 
